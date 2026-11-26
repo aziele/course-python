@@ -15,9 +15,17 @@ Proteins        : ?
 
 
 ## Zad. 2
-Rozszerz program `lab08.py`, aby obliczał łączną, średnią, minimalną i maksymalną długość sekwencji białkowych. Średnią długość wyświetl z dokładnością do jednego miejsca po przecinku.
+Rozszerz program `lab08.py`, aby obliczał sumaryczną liczbę wszystkich aminokwasów.
 
 Wynik:
+
+```
+Proteins        : ?
+Amino acids     : ?
+```
+
+## Zad. 3
+Rozszerz program `lab08.py`, aby obliczał średnią, minimalną i maksymalną długość sekwencji białkowych. Średnią długość wyświetl z dokładnością do jednego miejsca po przecinku.
 
 ```
 Proteins        : ?
@@ -29,7 +37,7 @@ Protein length
 ```
 
 
-## Zad. 3
+## Zad. 4
 Rozszerz program `lab08.py`, aby obliczał liczbę wystąpień i procentowy udział każdego aminokwasu we wszystkich sekwencjach łącznie.
 
 Przyjmij następujący zestaw 20 standardowych symboli aminokwasów:
@@ -56,7 +64,7 @@ Composition
   other         : ?          (?%)
 ```
 
-## Zad. 4
+## Zad. 5
 Rozszerz program `lab08.py`, aby dla każdego białka zapisywał do pliku `protein_stats.tsv` jego identyfikator, długość oraz liczbę i procentowy udział symboli spoza zestawu 20 standardowych aminokwasów.
 
 Procentowy udział oblicz względem długości danego białka i zapisz z dokładnością do trzech miejsc po przecinku. Kolumny rozdziel znakiem tabulacji (`\t`). W pierwszym wierszu umieść nazwy kolumn.
@@ -74,13 +82,13 @@ sp|O60613|SEP15_HUMAN 165 1 0.606
 ```
 
 
-## Zad. 5 (dla chętnych)
+## Zad. 6 (dla chętnych)
 Rozszerz program `lab08.py`, aby w pliku `protein_stats.tsv` zapisywał również opis każdego białka w dodatkowej kolumnie `protein_description`.
 
 Za opis przyjmij cały tekst nagłówka FASTA znajdujący się po pierwszej spacji. Identyfikator białka powinien nadal znajdować się w osobnej kolumnie.
 
 
-## Zad. 6 (dla chętnych)
+## Zad. 7 (dla chętnych)
 Rozszerz program `lab08.py`, aby znajdował grupy białek o identycznych sekwencjach. Identyfikatory białek z każdej grupy zawierającej co najmniej dwa rekordy zapisz w osobnym wierszu pliku `identical_sequences.txt`, rozdzielając je spacjami.
 
 Wyświetl również liczbę unikalnych sekwencji w całym zbiorze.
