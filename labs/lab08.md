@@ -35,7 +35,7 @@ Rozszerz program `lab08.py`, aby obliczał liczbę wystąpień i procentowy udzi
 Przyjmij następujący zestaw 20 standardowych symboli aminokwasów:
 
 ```python
-amino_acids = "ACDEFGHIKLMNPQRSTVWY"
+AMINO_ACIDS = "ACDEFGHIKLMNPQRSTVWY"
 ```
 
 Symbole spoza tego zestawu zlicz wspólnie w kategorii `other`. Procentowy udział oblicz względem łącznej długości wszystkich sekwencji, uwzględniając również symbole niestandardowe.
