@@ -10,7 +10,7 @@ Wyświetl liczbę wczytanych białek.
 Wynik:
 
 ```
-Proteins        : 20,652
+Proteins        : ?
 ```
 
 
@@ -20,12 +20,12 @@ Rozszerz program `lab08.py`, aby obliczał łączną, średnią, minimalną i ma
 Wynik:
 
 ```
-Proteins        : 20,652
-Amino acids     : 11,455,143
+Proteins        : ?
+Amino acids     : ?
 Protein length
-  min           : 2
-  mean          : 554.7
-  max           : 34,350
+  min           : ?
+  mean          : ?
+  max           : ?
 ```
 
 
@@ -43,34 +43,17 @@ Symbole spoza tego zestawu zlicz wspólnie w kategorii `other`. Procentowy udzia
 Pod podsumowaniem z poprzedniego zadania wyświetl wyniki w kolejności alfabetycznej, a kategorię other na końcu. Procenty wyświetl z dokładnością do trzech miejsc po przecinku.
 
 ```
-Proteins        : 20,652
-Amino acids     : 11,455,143
+Proteins        : ?
+Amino acids     : ?
 Protein length
-  min           : 2
-  mean          : 554.7
-  max           : 34,350
+  min           : ?
+  mean          : ?
+  max           : ?
 Composition
   A             : 803,415    (7.014%)
   C             : 263,387    (2.299%)
-  D             : 541,975    (4.731%)
-  E             : 813,866    (7.105%)
-  F             : 417,595    (3.645%)
-  G             : 752,832    (6.572%)
-  H             : 300,667    (2.625%)
-  I             : 495,905    (4.329%)
-  K             : 655,619    (5.723%)
-  L             : 1,141,058  (9.961%)
-  M             : 243,807    (2.128%)
-  N             : 409,902    (3.578%)
-  P             : 724,143    (6.322%)
-  Q             : 546,047    (4.767%)
-  R             : 645,981    (5.639%)
-  S             : 957,810    (8.361%)
-  T             : 615,912    (5.377%)
-  V             : 681,751    (5.951%)
-  W             : 138,850    (1.212%)
-  Y             : 304,519    (2.658%)
-  other         : 102        (0.001%)
+  ...
+  other         : ?          (?)
 ```
 
 ## Zad. 4
@@ -103,7 +86,7 @@ Rozszerz program `lab08.py`, aby znajdował grupy białek o identycznych sekwenc
 Wyświetl również liczbę unikalnych sekwencji w całym zbiorze.
 
 ```
-Unique sequences: 20,578
+Unique sequences: ?
 ```
 
 Przykładowa zawartość wynikowego pliku `identical_sequences.txt` (kolejność wierszy nie ma znaczenia).
@@ -116,6 +99,3 @@ sp|B7ZW38|HNRC3_HUMAN sp|P0DMR1|HNRC4_HUMAN
 sp|H3BUK9|POTB2_HUMAN sp|A0A0A6YYL3|POTEB_HUMAN
 ...
 ```
-
-
-
