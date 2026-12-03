@@ -19,7 +19,7 @@ Bioinformatyka, I rok
 | **06** | 12.11.2026 | [Słowniki](https://youtu.be/daefaLgNkw0) | [lab06](./labs/lab06.md)| [notes06](./notes/06.ipynb) |
 | **07** | 19.11.2026 | [Pliki](https://youtu.be/Uh2ebFW8OYM) | [lab07](./labs/lab07.md) | [notes07](./notes/07.ipynb) |
 | **08** | 26.11.2026 | Zadania utrwalające materiał | [lab08](./labs/lab08.md) | - |
-| **09** | 03.12.2026 | Zbiory, obsługa wyjątków | - | - |
+| **09** | 03.12.2026 | [Zbiory](https://youtu.be/W8KRzm-HUcc?t=1416), [obsługa wyjątków](https://youtu.be/NIWwJbo-9_8) | [lab09](./labs/lab09.md) | [notes09](./notes/09.ipynb) |
 | **10** | 10.12.2026 | Funkcje | - | -|
 | **11** | 17.12.2026 | Zasięgi nazw, listy składane | - | - |
 | **12** | 07.01.2027 | Generatory | - | - |
