@@ -4,7 +4,7 @@ Utwórz funkcję `complement`, która jako argument przyjmuje sekwencję DNA i z
 Input:
 
 ```python
-cdna = complement('ACTG')
+cdna = complement("ACTG")
 print(cdna)
 ```
 
@@ -20,7 +20,7 @@ Utwórz funkcję `reverse_complement`, która jako argument przyjmuje sekwencję
 Input:
 
 ```python
-rcdna = reverse_complement('ACTG')
+rcdna = reverse_complement("ACTG")
 print(rcdna)
 ```
 
@@ -36,13 +36,13 @@ Wykorzystując funkcję `reverse_complement` wygeneruj sekwencje odwrotnie kompl
 Input:
 
 ```python
-dna_lst = ['CTGACT', 'GCATAGT', 'TAGATTAT', 'CGATGTTTA']
+dna_lst = ["CTGACT", "GCATAGT", "TAGATTAT", "CGATGTTTA"]
 ```
 
 Output:
 
 ```python
-rcdna_lst = ['AGTCAG', 'ACTATGC', 'ATAATCTA', 'TAAACATCG']
+rcdna_lst = ["AGTCAG", "ACTATGC", "ATAATCTA", "TAAACATCG"]
 ```
 
 ## Zad. 4
@@ -51,8 +51,8 @@ Utwórz funkcję `hamming_distance`, która przyjmuje jako argumenty dwie sekwen
 Input:
 
 ```python
-seq1 = 'GAGCCTACTAACGGGAT'
-seq2 = 'CATCGTAATGACGGCCT'
+seq1 = "GAGCCTACTAACGGGAT"
+seq2 = "CATCGTAATGACGGCCT"
 distance = hamming_distance(seq1, seq2)
 print(distance)
 ```
@@ -106,17 +106,17 @@ Utwórz funkcję `restriction_sites`, która przyjmuje dwa argumenty - sekwencj�
 Input:
 
 ```python
-restriction_sites('TCAATGCATGCGGGTCTATATGCAT', size=4)
+restriction_sites("TCAATGCATGCGGGTCTATATGCAT", size=4)
 ```
 
 Output:
 
 ```python
 [
-  [5, 8, 'TGCA'],
-  [7, 10, 'CATG'],
-  [17, 20, 'TATA'],
-  [18, 21, 'ATAT'],
-  [21, 24, 'TGCA']
+  [5, 8, "TGCA"],
+  [7, 10, "CATG"],
+  [17, 20, "TATA"],
+  [18, 21, "ATAT"],
+  [21, 24, "TGCA"]
 ]
 ```
