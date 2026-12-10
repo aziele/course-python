@@ -24,8 +24,8 @@ Bioinformatyka, I rok
 | **11** | 17.12.2026 | Zasięgi nazw, listy składane | - | - |
 | **12** | 07.01.2027 | Generatory | - | - |
 | **13** | 14.01.2027 | Moduły | - | - |
-| **14** | 21.01.2027 | Programowanie obiektowe | - | - |
-| **15** | 28.01.2027 | Biblioteka standardowa | - | - |
+| **14** | 21.01.2027 | Biblioteka standardowa | - | - |
+| **15** | 28.01.2027 | Zaliczenie przedmiotu | - | - |
 
 
 #### Zadanie projektowe (dla chętnych)
