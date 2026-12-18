@@ -21,7 +21,7 @@ Bioinformatyka, I rok
 | **08** | 26.11.2026 | Zadania utrwalające materiał | [lab08](./labs/lab08.md) | - |
 | **09** | 03.12.2026 | [Zbiory](https://youtu.be/W8KRzm-HUcc?t=1416), [obsługa wyjątków](https://youtu.be/NIWwJbo-9_8) | [lab09](./labs/lab09.md) | [notes09](./notes/09.ipynb) |
 | **10** | 10.12.2026 | [Funkcje](https://youtu.be/9Os0o3wzS_I) | [lab10](./labs/lab10.md) | [notes10](./notes/10.ipynb) |
-| **11** | 17.12.2026 | Zasięgi nazw, listy składane | [lab11](./labs/lab11.md) | - |
+| **11** | 17.12.2026 | [Zasięgi nazw](https://youtu.be/QVdf0LgmICw), [listy składane](https://youtu.be/3dt4OGnU5sM) | [lab11](./labs/lab11.md) | [notes11](./notes/11.ipynb) |
 | **12** | 07.01.2027 | Generatory | - | - |
 | **13** | 14.01.2027 | Moduły | - | - |
 | **14** | 21.01.2027 | Biblioteka standardowa | - | - |
